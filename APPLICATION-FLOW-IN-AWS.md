@@ -1,0 +1,36 @@
+STEP-1:- We need to create or login into an aws account because to access the aws resources
+
+Step-2: After signing up we need to create an EC2 instances as below
+
+
+Step-3: after following all steps we need to give access to Anywhere rather custom
+
+
+Step-4:after creating an instance it will ask to generate a key-pair value to access the perticular instance Step-5: NO we need to load that key into puttygen tool because PuTTYgen is an key generator tool for creating SSH keys for PuTTY.
+
+
+Step-6: AFter loading that key we need to save as .ppk file which is a putty private key extension Step-7: We need to connect the rails application to aws by updating hostname in putty which was an public ip generated in Ec2 instance.
+
+
+
+STep-8 we need to pull image from docker-hub into ec2 instance using command sudo docker run -it -p 3000:3000 gunayakkala/photosite:photositeapp
+
+
+
+Step-9 Navigate to 13.52.248.211:3000 to DISPLAY PAGE
+
+
+
+STEP-10: click on user to display each individual profile
+
+
+
+PROFILE-1
+
+
+
+PROFILE-2
+
+
+
+Here we need to create a s3 BUCKET AND CODE TO IMPLEMENT IMAGES FROM BUCKET
