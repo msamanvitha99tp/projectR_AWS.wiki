@@ -13,7 +13,7 @@ Step-6: AFter loading that key we need to save as .ppk file which is a putty pri
 
 
 
-STep-8 we need to pull image from docker-hub into ec2 instance using command sudo docker run -it -p 3000:3000 gunayakkala/photosite:photositeapp
+STep-8 we need to pull image from docker-hub into ec2 instance using command sudo docker run -it -p 3000:3000 xxxxxx /photosite:photositeapp
 
 
 
