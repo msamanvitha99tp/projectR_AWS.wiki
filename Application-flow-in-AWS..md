@@ -27,16 +27,19 @@ STep-8 we need to pull image from docker-hub into ec2 instance using command sud
 
 
 
-Step-9 Navigate to 13.52.248.211:3000 to DISPLAY PAGE
+Step-9 Navigate to 127.0.0.1:3000 to DISPLAY PAGE
 
+![Screenshot (7)](https://user-images.githubusercontent.com/100748085/156822500-707e9941-b49f-4934-8ef9-870a7ae47200.png)
 
 
 STEP-10: click on user to display each individual profile
 
+![Screenshot (8)](https://user-images.githubusercontent.com/100748085/156822628-dcaff67a-9683-462c-9ba1-9d0df0dac4f8.png)
 
 
 PROFILE-1
 
+![Screenshot (9)](https://user-images.githubusercontent.com/100748085/156822549-43c981b0-cfcb-4c1c-8bd1-9cb5c90269c2.png)
 
 
 PROFILE-2
