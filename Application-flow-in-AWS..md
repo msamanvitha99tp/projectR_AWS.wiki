@@ -5,6 +5,7 @@ Step-2: After signing up we need to create an EC2 instances as below
 
 
 Step-3: after following all steps we need to give access to Anywhere rather custom
+![156171600-d58707a8-5299-4bfc-ad9a-d17e170bebd7](https://user-images.githubusercontent.com/100748085/156822771-ce6f9466-9da9-4298-b84d-f7d33d4b46ad.png)
 
 
 Step-4:after creating an instance it will ask to generate a key-pair value to access the perticular instance 
