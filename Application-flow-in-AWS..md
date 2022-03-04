@@ -1,6 +1,7 @@
 STEP-1:- We need to create or login into an aws account because to access the aws resources
 
 Step-2: After signing up we need to create an EC2 instances as below
+![Screenshot (5)](https://user-images.githubusercontent.com/100748085/156822704-acfeb346-d62d-4d74-a215-c57340f1f801.png)
 
 
 Step-3: after following all steps we need to give access to Anywhere rather custom
