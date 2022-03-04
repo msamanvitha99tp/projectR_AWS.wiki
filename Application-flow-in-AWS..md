@@ -34,3 +34,15 @@ PROFILE-2
 
 
 Here we need to create a s3 BUCKET AND CODE TO IMPLEMENT IMAGES FROM BUCKET
+
+
+
+
+
+
+
+![Screenshot (6)](https://user-images.githubusercontent.com/100748085/156821169-060601a4-7d28-461c-b1b1-72c2619f9194.png)
+
+
+
+
