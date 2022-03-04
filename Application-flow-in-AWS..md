@@ -10,10 +10,10 @@ Step-4:after creating an instance it will ask to generate a key-pair value to ac
 
 Step-5: NO we need to load that key into puttygen tool because PuTTYgen is an key generator tool for creating SSH keys for PuTTY.
 
+![156172032-6153ebec-7016-450c-b79c-7e50ea13af00](https://user-images.githubusercontent.com/100748085/156822159-6c305879-cf5c-4451-af4c-0995d822019c.png)
 
 
 
-![Uploading 156172032-6153ebec-7016-450c-b79c-7e50ea13af00.png…]()
 
 
 
