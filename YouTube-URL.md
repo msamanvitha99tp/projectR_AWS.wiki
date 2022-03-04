@@ -1,5 +1,2 @@
-1.Photosite application using Rails application URL:
+1.Photosite application using Rails application URL: https://youtu.be/-T_awNOnsqs
 
-2.Deploying Application into Docker URL: 
-
-3.Deploying application on AWS using Docker URL:
