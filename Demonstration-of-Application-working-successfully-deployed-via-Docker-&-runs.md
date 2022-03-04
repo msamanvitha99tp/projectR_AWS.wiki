@@ -3,6 +3,7 @@ Step-1:Initially we need to create a ruby on rails application that implements o
 
 
 Step-2: After creating a application we need to create a repository in docker , so that we can push the code into the docker.
+![Screenshot (10)](https://user-images.githubusercontent.com/100748085/156822993-2eefd83c-5f7f-4ca0-9252-0542d626b33a.png)
 
 
 
