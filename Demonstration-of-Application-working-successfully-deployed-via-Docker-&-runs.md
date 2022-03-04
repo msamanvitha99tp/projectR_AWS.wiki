@@ -1,4 +1,5 @@
 Step-1:Initially we need to create a ruby on rails application that implements only a little of a photo sharing site with the help of controllers and modules we can create application in ruby on rails. as below attachment
+![Screenshot (16)](https://user-images.githubusercontent.com/100748085/156824312-9df2381d-f503-4259-bbd2-cbe2031b1ffe.png)
 
 
 
