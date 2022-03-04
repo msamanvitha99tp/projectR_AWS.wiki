@@ -6,10 +6,20 @@ Step-2: After signing up we need to create an EC2 instances as below
 Step-3: after following all steps we need to give access to Anywhere rather custom
 
 
-Step-4:after creating an instance it will ask to generate a key-pair value to access the perticular instance Step-5: NO we need to load that key into puttygen tool because PuTTYgen is an key generator tool for creating SSH keys for PuTTY.
+Step-4:after creating an instance it will ask to generate a key-pair value to access the perticular instance 
+
+Step-5: NO we need to load that key into puttygen tool because PuTTYgen is an key generator tool for creating SSH keys for PuTTY.
+
+
+
+
+![Uploading 156172032-6153ebec-7016-450c-b79c-7e50ea13af00.png…]()
+
+
 
 
 Step-6: AFter loading that key we need to save as .ppk file which is a putty private key extension Step-7: We need to connect the rails application to aws by updating hostname in putty which was an public ip generated in Ec2 instance.
+![156172467-dbb1e1fe-7a12-48c3-b860-623361517dcb](https://user-images.githubusercontent.com/100748085/156822096-0c350018-e7f0-43d6-ae26-3aadb0f3c32a.png)
 
 
 
